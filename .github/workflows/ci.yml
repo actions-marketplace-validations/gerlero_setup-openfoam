@@ -38,13 +38,14 @@ jobs:
           - 10
           - 9
         os:
+          - ubuntu-26.04
           - ubuntu-24.04
           - ubuntu-22.04
+          - ubuntu-26.04-arm
           - ubuntu-24.04-arm
           - ubuntu-22.04-arm
           - macos-26
           - macos-15
-          - macos-14
           - macos-26-intel
           - macos-15-intel
         exclude:
@@ -66,7 +67,7 @@ jobs:
             openfoam-version: 10
           - os: ubuntu-26.04
             openfoam-version: 9
-          - os: ubuntu-26.04
+          - os: ubuntu-24.04
             openfoam-version: 2206
           - os: ubuntu-24.04
             openfoam-version: 2112
@@ -80,6 +81,14 @@ jobs:
             openfoam-version: 10
           - os: ubuntu-24.04
             openfoam-version: 9
+          - os: ubuntu-26.04-arm
+            openfoam-version: 2406
+          - os: ubuntu-26.04-arm
+            openfoam-version: 2312
+          - os: ubuntu-26.04-arm
+            openfoam-version: 2306
+          - os: ubuntu-26.04-arm
+            openfoam-version: 2212
           - os: ubuntu-26.04-arm
             openfoam-version: 2206
           - os: ubuntu-26.04-arm
@@ -175,24 +184,6 @@ jobs:
           - os: macos-15
             openfoam-version: 10
           - os: macos-15
-            openfoam-version: 9
-          - os: macos-14
-            openfoam-version: 2106
-          - os: macos-14
-            openfoam-version: 2012
-          - os: macos-14
-            openfoam-version: 2006
-          - os: macos-14
-            openfoam-version: 14
-          - os: macos-14
-            openfoam-version: 13
-          - os: macos-14
-            openfoam-version: 12
-          - os: macos-14
-            openfoam-version: 11
-          - os: macos-14
-            openfoam-version: 10
-          - os: macos-14
             openfoam-version: 9
           - os: macos-26-intel
             openfoam-version: 2606
@@ -290,7 +281,6 @@ jobs:
           - ubuntu:20.04
           - debian:trixie
           - debian:bookworm
-          - debian:bullseye
         exclude:
           - container: ubuntu:26.04
             openfoam-version: 2206
@@ -371,22 +361,6 @@ jobs:
           - container: debian:bookworm
             openfoam-version: 8
           - container: debian:bookworm
-            openfoam-version: 7
-          - container: debian:bullseye
-            openfoam-version: 14
-          - container: debian:bullseye
-            openfoam-version: 13
-          - container: debian:bullseye
-            openfoam-version: 12
-          - container: debian:bullseye
-            openfoam-version: 11
-          - container: debian:bullseye
-            openfoam-version: 10
-          - container: debian:bullseye
-            openfoam-version: 9
-          - container: debian:bullseye
-            openfoam-version: 8
-          - container: debian:bullseye
             openfoam-version: 7
     steps:
     - name: Checkout
